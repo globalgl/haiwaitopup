@@ -27,12 +27,12 @@
 
 ## 内容导航
 
-| 板块 | 入口 / 说明 | 适用人群 |
+| 板块 | 入口 / 说明 |
 | :--- | :--- | :--- |
-| **cardmvp海外充值平台** | [https://www.cardmvp.com/](https://www.cardmvp.com/) | 中文用户 / 华语服务需求 |
-| **CARDMVP国际站** | [https://www.cardmvp.com/en](https://www.cardmvp.com/en) | 海外用户 / 英文界面需求 |
-| **充值与订阅教程** | 持续更新常见平台操作与注意事项 | 首次使用或需要核对流程的用户 |
-| **跨境支付防坑** | 下单前核对与常见问题排查 | 关注支付安全与到账效率的用户 |
+| **cardmvp海外充值平台** | [海外给 bigo 充值钻石，我在 CARDMVP 的一次实测记录](cardmvp-bigo-reciew.html) | 
+| **CARDMVP国际站** | [https://www.cardmvp.com/en](https://www.cardmvp.com/en) | 
+| **充值与订阅教程** | 持续更新常见平台操作与注意事项 | 
+| **跨境支付防坑** | 下单前核对与常见问题排查 | 
 
 ---
 
