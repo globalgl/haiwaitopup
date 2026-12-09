@@ -25,19 +25,45 @@
 
 ---
 
-## 中文内容导航
+<h3>中文内容导航</h3>
+<table style="width: 100%; border-collapse: collapse; margin-bottom: 24px; text-align: left;">
+  <thead>
+    <tr style="border-bottom: 2px solid #e2e8f0;">
+      <th style="padding: 10px 8px; width: 35%;">板块</th>
+      <th style="padding: 10px 8px;">入口 / 说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="border-bottom: 1px solid #e2e8f0;">
+      <td style="padding: 10px 8px;"><strong>cardmvp海外充值平台</strong></td>
+      <td style="padding: 10px 8px;"><a href="cardmvp-bigo-review.html">海外给 bigo 充值钻石，我在 CARDMVP 的一次实测记录</a></td>
+    </tr>
+    <tr style="border-bottom: 1px solid #e2e8f0;">
+      <td style="padding: 10px 8px;"><strong>CARDMVP国际站</strong></td>
+      <td style="padding: 10px 8px;"><a href="https://www.cardmvp.com/en" target="_blank" rel="noopener noreferrer">https://www.cardmvp.com/en</a></td>
+    </tr>
+  </tbody>
+</table>
 
-| 板块 | 入口 / 说明 |
-| :--- | :--- | :--- |
-| **cardmvp海外充值平台** | [海外给 bigo 充值钻石，我在 CARDMVP 的一次实测记录](cardmvp-bigo-review.html) | 
-| **CARDMVP国际站** | [https://www.cardmvp.com/en](https://www.cardmvp.com/en) | 
-
-## 英文内容导航
-
-| 板块 | 入口 / 说明 |
-| :--- | :--- | :--- |
-| **cardmvp海外充值平台** | [Chamet Top Up from Overseas: What I Learned the Hard Way](chamet-top-up-review.html) | 
-| **CARDMVP国际站** | [https://www.cardmvp.com/en](https://www.cardmvp.com/en) | 
+<h3>英文内容导航</h3>
+<table style="width: 100%; border-collapse: collapse; text-align: left;">
+  <thead>
+    <tr style="border-bottom: 2px solid #e2e8f0;">
+      <th style="padding: 10px 8px; width: 35%;">板块</th>
+      <th style="padding: 10px 8px;">入口 / 说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr style="border-bottom: 1px solid #e2e8f0;">
+      <td style="padding: 10px 8px;"><strong>cardmvp海外充值平台</strong></td>
+      <td style="padding: 10px 8px;"><a href="chamet-top-up-review.html">Chamet Top Up from Overseas: What I Learned the Hard Way</a></td>
+    </tr>
+    <tr style="border-bottom: 1px solid #e2e8f0;">
+      <td style="padding: 10px 8px;"><strong>CARDMVP国际站</strong></td>
+      <td style="padding: 10px 8px;"><a href="https://www.cardmvp.com/en" target="_blank" rel="noopener noreferrer">https://www.cardmvp.com/en</a></td>
+    </tr>
+  </tbody>
+</table>
 ---
 
 ## 跨境支付与使用建议
