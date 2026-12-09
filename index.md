@@ -25,15 +25,19 @@
 
 ---
 
-## 内容导航
+## 中文内容导航
 
 | 板块 | 入口 / 说明 |
 | :--- | :--- | :--- |
-| **cardmvp海外充值平台** | [海外给 bigo 充值钻石，我在 CARDMVP 的一次实测记录](cardmvp-bigo-reciew.html) | 
+| **cardmvp海外充值平台** | [海外给 bigo 充值钻石，我在 CARDMVP 的一次实测记录](cardmvp-bigo-review.html) | 
 | **CARDMVP国际站** | [https://www.cardmvp.com/en](https://www.cardmvp.com/en) | 
-| **充值与订阅教程** | 持续更新常见平台操作与注意事项 | 
-| **跨境支付防坑** | 下单前核对与常见问题排查 | 
 
+## 英文内容导航
+
+| 板块 | 入口 / 说明 |
+| :--- | :--- | :--- |
+| **cardmvp海外充值平台** | [Chamet Top Up from Overseas: What I Learned the Hard Way](chamet-top-up-review.html) | 
+| **CARDMVP国际站** | [https://www.cardmvp.com/en](https://www.cardmvp.com/en) | 
 ---
 
 ## 跨境支付与使用建议
