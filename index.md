@@ -1,15 +1,16 @@
-<div align="center">
-
-# cardmvp海外充值平台 / CARDMVP国际站
-
-**实用海外生活与数字消费指南｜海外充值、国际站指引、会员订阅、礼品卡兑换与跨境支付防坑教程**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-success.svg)]()
-[![Language](https://img.shields.io/badge/Language-ZH%20%7C%20EN-informational.svg)]()
-
-[中文主站](https://www.cardmvp.com/) · [CARDMVP国际站](https://www.cardmvp.com/en) · [快速索引](#内容导航) · [防坑提醒](#跨境支付与使用建议)
-
+<div align="center" style="margin-bottom: 24px;">
+  <h1>cardmvp海外充值平台 / CARDMVP国际站</h1>
+  <p><strong>实用海外生活与数字消费指南｜海外充值、国际站指引、会员订阅、礼品卡兑换与跨境支付防坑教程</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/Status-Active-success.svg" alt="Status" />
+    <img src="https://img.shields.io/badge/Language-ZH%20%7C%20EN-informational.svg" alt="Language" />
+  </p>
+  <p>
+    <a href="https://www.cardmvp.com/" target="_blank" rel="noopener noreferrer">中文主站</a> ·
+    <a href="https://www.cardmvp.com/en" target="_blank" rel="noopener noreferrer">CARDMVP国际站</a> ·
+    <a href="#内容导航">快速索引</a> ·
+    <a href="#跨境支付与使用建议">防坑提醒</a>
+  </p>
 </div>
 
 ---
@@ -25,46 +26,63 @@
 
 ---
 
+<h2 id="内容导航">内容导航</h2>
+
 <h3>中文内容导航</h3>
-<table style="width: 100%; border-collapse: collapse; margin-bottom: 24px; text-align: left;">
-  <thead>
-    <tr style="border-bottom: 2px solid #e2e8f0;">
-      <th style="padding: 10px 8px; width: 35%;">板块</th>
-      <th style="padding: 10px 8px;">入口 / 说明</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr style="border-bottom: 1px solid #e2e8f0;">
-      <td style="padding: 10px 8px;"><strong>cardmvp海外充值平台</strong></td>
-      <td style="padding: 10px 8px;"><a href="cardmvp-bigo-review.html">海外给 bigo 充值钻石，我在 CARDMVP 的一次实测记录</a></td>
-    </tr>
-    <tr style="border-bottom: 1px solid #e2e8f0;">
-      <td style="padding: 10px 8px;"><strong>CARDMVP国际站</strong></td>
-      <td style="padding: 10px 8px;"><a href="https://www.cardmvp.com/en" target="_blank" rel="noopener noreferrer">https://www.cardmvp.com/en</a></td>
-    </tr>
-  </tbody>
-</table>
+<div style="display: grid; gap: 12px; margin-bottom: 24px;">
+
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #1d4ed8; font-weight: 600; margin-bottom: 4px;">
+      cardmvp海外充值平台 · 实测攻略
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="cardmvp-bigo-review.html" style="color: #0f172a; text-decoration: none;">
+        海外给 bigo 充值钻石，我在 CARDMVP 的一次实测记录 &rarr;
+      </a>
+    </div>
+  </div>
+
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #0f766e; font-weight: 600; margin-bottom: 4px;">
+      CARDMVP国际站 · 官方入口
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="https://www.cardmvp.com/en" target="_blank" rel="noopener noreferrer" style="color: #0f172a; text-decoration: none;">
+        访问 CARDMVP 国际站（https://www.cardmvp.com/en） &rarr;
+      </a>
+    </div>
+  </div>
+
+</div>
 
 <h3>英文内容导航</h3>
-<table style="width: 100%; border-collapse: collapse; text-align: left;">
-  <thead>
-    <tr style="border-bottom: 2px solid #e2e8f0;">
-      <th style="padding: 10px 8px; width: 35%;">板块</th>
-      <th style="padding: 10px 8px;">入口 / 说明</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr style="border-bottom: 1px solid #e2e8f0;">
-      <td style="padding: 10px 8px;"><strong>cardmvp海外充值平台</strong></td>
-      <td style="padding: 10px 8px;"><a href="chamet-top-up-review.html">Chamet Top Up from Overseas: What I Learned the Hard Way</a></td>
-    </tr>
-    <tr style="border-bottom: 1px solid #e2e8f0;">
-      <td style="padding: 10px 8px;"><strong>CARDMVP国际站</strong></td>
-      <td style="padding: 10px 8px;"><a href="https://www.cardmvp.com/en" target="_blank" rel="noopener noreferrer">https://www.cardmvp.com/en</a></td>
-    </tr>
-  </tbody>
-</table>
----
+<div style="display: grid; gap: 12px; margin-bottom: 24px;">
+
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #1d4ed8; font-weight: 600; margin-bottom: 4px;">
+      cardmvp海外充值平台 · English Review
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="chamet-top-up-review.html" style="color: #0f172a; text-decoration: none;">
+        Chamet Top Up from Overseas: What I Learned the Hard Way &rarr;
+      </a>
+    </div>
+  </div>
+
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #0f766e; font-weight: 600; margin-bottom: 4px;">
+      CARDMVP国际站 · Official Portal
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="https://www.cardmvp.com/en" target="_blank" rel="noopener noreferrer" style="color: #0f172a; text-decoration: none;">
+        Visit CARDMVP International (https://www.cardmvp.com/en) &rarr;
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<hr />
 
 ## 跨境支付与使用建议
 
