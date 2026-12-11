@@ -31,6 +31,17 @@
 <h3>中文内容导航</h3>
 <div style="display: grid; gap: 12px; margin-bottom: 24px;">
 
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #d97706; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #b45309; font-weight: 600; margin-bottom: 4px;">
+      抖音嘉年华 · 赛事充值攻略（2026-12-11 新增）
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="douyin-carnival-cardmvp-zh.html" style="color: #0f172a; text-decoration: none;">
+        抖音嘉年华总结赛观赛送礼充值准备清单（cardmvp 国际站） &rarr;
+      </a>
+    </div>
+  </div>
+
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
     <div style="font-size: 12px; color: #1d4ed8; font-weight: 600; margin-bottom: 4px;">
       cardmvp海外充值平台 · 实测攻略
@@ -57,6 +68,17 @@
 
 <h3>英文内容导航</h3>
 <div style="display: grid; gap: 12px; margin-bottom: 24px;">
+
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #7c3aed; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #6d28d9; font-weight: 600; margin-bottom: 4px;">
+      Chamet Recharge · English Guide（New 2026-12-11）
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="chamet-recharge-guide-en.html" style="color: #0f172a; text-decoration: none;">
+        Chamet Recharge Guide from Overseas: A Step-by-Step Walkthrough &rarr;
+      </a>
+    </div>
+  </div>
 
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
     <div style="font-size: 12px; color: #1d4ed8; font-weight: 600; margin-bottom: 4px;">
