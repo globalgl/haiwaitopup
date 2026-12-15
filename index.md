@@ -31,6 +31,17 @@
 <h3>中文内容导航</h3>
 <div style="display: grid; gap: 12px; margin-bottom: 24px;">
 
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #1565c0; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #1565c0; font-weight: 600; margin-bottom: 4px;">
+      价格参考 · 简体中文（2026-12-15 新增）
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="douyincoin-price-guide-zh.html" style="color: #0f172a; text-decoration: none;">
+        抖币购买方式与价格参考：换算基准、渠道差异和怎么选更划算 &rarr;
+      </a>
+    </div>
+  </div>
+
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #d97706; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
     <div style="font-size: 12px; color: #b45309; font-weight: 600; margin-bottom: 4px;">
       抖音嘉年华 · 赛事充值攻略（2026-12-11 新增）
@@ -68,6 +79,17 @@
 
 <h3>英文内容导航</h3>
 <div style="display: grid; gap: 12px; margin-bottom: 24px;">
+
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #c1354b; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #c1354b; font-weight: 600; margin-bottom: 4px;">
+      Xiaohongshu / RedNote Coins · English Guide（New 2026-12-15）
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="xiaohongshu-recharge-en.html" style="color: #0f172a; text-decoration: none;">
+        How to Top Up Xiaohongshu (RedNote) Coins From Overseas — The Practical Guide &rarr;
+      </a>
+    </div>
+  </div>
 
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #7c3aed; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
     <div style="font-size: 12px; color: #6d28d9; font-weight: 600; margin-bottom: 4px;">
