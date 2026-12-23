@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BIGO Live 钻石直充技术核对与 30 分钟未到账排查手册</title>
+<meta name="description" content="BIGO Live 钻石未到账排查手册：区分 Diamonds 与 Beans、梳理 Noble 贵族等级月度重置速查表，给出清缓存、核对 Bigo ID、查银行账单到 30 分钟后凭单号联系客服的完整流程。" />
+<meta name="keywords" content="BIGO Live充值,BIGO钻石,Diamonds,Beans,BIGO贵族等级,Noble重置,钻石未到账排查,CARDMVP" />
+<meta name="author" content="globalgl" />
+<meta name="robots" content="index,follow" />
+<meta property="og:title" content="BIGO Live 钻石直充技术核对与 30 分钟未到账排查手册" />
+<meta property="og:description" content="BIGO Live 钻石未到账排查手册：区分 Diamonds 与 Beans、梳理 Noble 贵族等级月度重置速查表，给出清缓存、核对 Bigo ID、查银行账单到 30 分钟后凭单号联系客服的完整流程。" />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="zh_CN" />
+<meta name="article:published_time" content="2026-12-23" />
+<style>
+
+  :root{--bg:#f7f9fb;--card:#fff;--ink:#182230;--muted:#5b6b7c;--line:#e2e8ef;--blue:#1565c0;--bluebg:#eef5ff;--teal:#0f766e;--amber:#b45309}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.85 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .shell{max-width:860px;margin:0 auto;padding:0 22px 70px}
+  .hero{background:linear-gradient(120deg,#0d47a1,#1565c0);color:#fff;border-radius:0 0 18px 18px;padding:40px 34px 34px;margin-bottom:26px}
+  .hero .eyebrow{font-size:12px;letter-spacing:.16em;opacity:.85}
+  h1{font-size:26px;line-height:1.45;margin:12px 0 10px}
+  .hero p{margin:0;opacity:.92;font-size:14px}
+  .disc{display:inline-block;margin-top:18px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:7px 12px;font-size:12.5px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px 26px;margin:18px 0}
+  h2{font-size:19px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--blue)}
+  h2 .num{font:13px/1 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--blue);color:#fff;padding:5px 8px;border-radius:4px;margin-right:8px}
+  h3{font-size:16px;margin:20px 0 8px;color:#0d47a1}
+  p{margin:10px 0}
+  blockquote{background:var(--bluebg);border-left:4px solid var(--blue);padding:12px 16px;border-radius:0 6px 6px 0;margin:14px 0;color:#0d47a1}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:var(--bluebg);font-weight:700;color:#0d47a1}
+  tr:nth-child(even) td{background:#fafcff}
+  code{font:13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:#edf2f7;padding:1px 6px;border-radius:3px}
+  pre{background:#0f1e33;color:#dbeafe;padding:18px 20px;border-radius:8px;overflow-x:auto;font:12.5px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace}
+  pre code{background:none;padding:0;color:inherit}
+  ul,ol{margin:10px 0;padding-left:22px}
+  li{margin:7px 0}
+  .check li{list-style:none;position:relative;padding-left:28px}
+  .check li:before{content:"\2610";position:absolute;left:0;font-size:17px;color:var(--amber)}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:30px}
+  a{color:var(--blue)}
+  @media(max-width:640px){table{display:block;overflow-x:auto}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">Troubleshooting Manual · BIGO Live</div>
+    <h1>BIGO Live 钻石直充技术核对与 30 分钟未到账排查手册</h1>
+    <p class="lede">排查视角，写给客服与自助下单用户。核心原则只有一条：先分清余额类型、再核对 ID、最后查支付状态，任何一步没确认前都不要重复下单。</p>
+    <div class="docbar"><span>场景：Diamonds 未到账</span><span>窗口：付款后 30 分钟</span><span>更新：2026-12</span></div>
+  </div>
+</header>
+<div class="wrap">
+
+<blockquote>排查视角，写给客服与自助下单用户。核心原则只有一条：<strong>先分清余额类型、再核对 ID、最后查支付状态</strong>，任何一步没确认前都不要重复下单。</blockquote>
+<section><h2 id="先分清两个余额DiamondsvsBeans"><span class="num">01</span>先分清两个余额：Diamonds vs. Beans</h2>
+<p>工单里最常见的误会，是把「钻石没到账」和「豆子没到账」混为一谈。这两个是不同账户、不同方向的东西：</p>
+<table><thead><tr>
+<th>项目</th>
+<th>Diamonds（钻石）</th>
+<th>Beans（豆子 / 咖啡豆）</th>
+</tr></thead><tbody>
+<tr>
+<td>归属</td>
+<td>观众（充值方）</td>
+<td>主播（收礼方）</td>
+</tr>
+<tr>
+<td>来源</td>
+<td>用真钱充值购买</td>
+<td>观众用钻石送礼物后，礼物折算而来</td>
+</tr>
+<tr>
+<td>用途</td>
+<td>在直播间送虚拟礼物、参与活动</td>
+<td>按 BIGO 官方提现规则兑换现金</td>
+</tr>
+<tr>
+<td>能否直接充值</td>
+<td>能，ID 直充的对象就是它</td>
+<td>不能，只能由礼物转化</td>
+</tr>
+<tr>
+<td>常见误报</td>
+<td>「我付了钱，钻石怎么没多」</td>
+<td>「礼物送了，豆子怎么没涨」</td>
+</tr>
+</tbody></table>
+<p><strong>结论</strong>：需要直充的是 <strong>Diamonds</strong>。如果你要核对的是主播侧的 Beans，那属于礼物结算与提现问题，不按充值未到账流程处理。</p>
+</section>
+<section><h2 id="贵族等级Noble月度重置速查表"><span class="num">02</span>贵族等级（Noble）月度重置速查表</h2>
+<p>贵族等级按<strong>每月达标钻石消费</strong>计算，1 钻石 ≈ 1 贵族积分，与终身累计的 VIP 等级是两套体系。贵族积分在 <strong>每月 1 日 00:00 UTC</strong> 重置，已获得的徽章记录与 Beans 保留，但当前等级进度归零，需要重新达标维持。</p>
+<table><thead><tr>
+<th>贵族等级</th>
+<th>中文常用叫法</th>
+<th>月度钻石门槛（社区观察值）</th>
+<th>到期/重置说明</th>
+</tr></thead><tbody>
+<tr>
+<td>Baron</td>
+<td>骑士 / 男爵</td>
+<td>1,000 – 2,999</td>
+<td>每月 1 日 00:00 UTC 积分清零</td>
+</tr>
+<tr>
+<td>Viscount</td>
+<td>子爵</td>
+<td>3,000 – 7,999</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>Earl</td>
+<td>伯爵</td>
+<td>8,000 – 14,999</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>Marquis</td>
+<td>侯爵</td>
+<td>15,000 – 29,999</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>Duke</td>
+<td>公爵</td>
+<td>30,000 – 59,999</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>Duke+</td>
+<td>更高阶</td>
+<td>60,000 以上</td>
+<td>同上</td>
+</tr>
+</tbody></table>
+<blockquote>门槛为社区长期观察值，BIGO 未在公开更新日志中发布官方贵族等级表；实际进度以 App 内「贵族等级统计」页为准。系统在到期前 7 天、3 天、1 天会发续期提醒。</blockquote>
+<p><strong>排查上的意义</strong>：用户说「我上个月还是公爵，这个月等级掉了」——先查贵族积分重置，不是钻石丢失。钻石余额本身不会因为贵族重置而清零。</p>
+</section>
+<section><h2 id="未到账3步自查升级客服流程文字版"><span class="num">03</span>未到账 3 步自查 + 升级客服流程（文字版）</h2>
+<p>付款后 30 分钟内按下面顺序走，<strong>不要跳步、不要中途重付</strong>：</p>
+<pre><code>[付款完成，保存订单号]
+        │
+        ▼
+┌──────────────────────────────────────┐
+│ Step 1  清后台缓存、重进钱包          │
+│ 完全杀掉 BIGO LIVE 进程 → 重新打开   │
+│ → Me / Wallet 看 Diamonds 余额        │
+│ 未刷新？等 1–2 分钟再刷一次           │
+└──────────────┬───────────────────────┘
+               │ 仍未见钻石
+               ▼
+┌──────────────────────────────────────┐
+│ Step 2  核对小号 / 主号 ID            │
+│ Me → 右上笔形图标 → 资料页 Bigo ID    │
+│ 与下单填写的 ID 逐位比对              │
+│ 注意是否登错小号、是否复制带空格       │
+└──────────────┬───────────────────────┘
+               │ ID 一致
+               ▼
+┌──────────────────────────────────────┐
+│ Step 3  检查银行账单状态              │
+│ 已扣款 / 预授权 / 已退回？            │
+│ 截图含时间、金额、商户名、卡末四位     │
+└──────────────┬───────────────────────┘
+               │ 已扣款且 ID 正确
+               ▼
+┌──────────────────────────────────────┐
+│ 满 30 分钟仍未到账                    │
+│ → 凭【订单号 + Bigo ID + 付款截图】   │
+│   联系对应渠道客服查询，禁止重复下单   │
+└──────────────────────────────────────┘</code></pre>
+<h3>每一步的判定要点</h3>
+<ul><li><strong>Step 1 缓存</strong>：App 余额显示有延迟是常态，杀后台重进能解决相当一部分「未到账」工单；同时确认自己没把 Diamonds 页面和 Beans 页面看混。</li>
+<li><strong>Step 2 ID</strong>：Bigo ID 是账号识别码，不是显示昵称。多账号用户尤其容易在下单时填了 A 号、到账后去 B 号里找。一旦 ID 填错且已入账，虚拟商品通常无法撤回。</li>
+<li><strong>Step 3 账单</strong>：银行显示「预授权 / 处理中」不等于完成扣款，也不代表订单失败；显示「已退回」再考虑换方式重试。保留完整账单截图是后续查单的唯一硬凭据。</li>
+<li><strong>升级客服</strong>：满 30 分钟再提交，把订单号放在第一行，附 Bigo ID 与付款截图；不要再下一笔「备用订单」，否则容易变成两笔已到账、两笔要解释。</li></ul>
+</section>
+<section><h2 id="客服收单信息模板"><span class="num">04</span>客服收单信息模板</h2>
+<pre><code>订单号：
+Bigo ID（纯数字/原样复制）：
+充值钻石档位：
+付款时间（含时区）：
+付款方式与金额：
+App 内当前 Diamonds 余额：
+已做排查：Step 1 ✅ / Step 2 ✅ / Step 3 ✅</code></pre>
+</section>
+<section><h2 id="安全底线"><span class="num">05</span>安全底线</h2>
+<p>BIGO 官方不会要求你向个人账户转账「解冻」钻石或豆子，也不存在能免费生成 Diamonds / Beans 的外挂与 MOD 包。ID 直充全程不需要提供登录密码、短信验证码或扫码授权；遇到索要这些信息的渠道直接停止交易。</p>
+</section>
+<section><h2 id="参考通道"><span class="num">06</span>参考通道</h2>
+<p>需要按 Bigo ID 自助核对档位与下单字段时，可查看 <a href="https://www.cardmvp.com/goods/info/bigo" target="_blank" rel="noopener noreferrer">CARDMVP Bigo Live 充值</a> 商品页，确认支持面额与所需填写信息后再付款。</p></section>
+
+</div>
+<footer>贵族门槛为社区观察值，实际进度以 BIGO App 内页面为准</footer>
+</body>
+</html>
