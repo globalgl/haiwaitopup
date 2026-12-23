@@ -31,6 +31,17 @@
 <h3>中文内容导航</h3>
 <div style="display: grid; gap: 12px; margin-bottom: 24px;">
 
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #0f766e; font-weight: 600; margin-bottom: 4px;">
+      BIGO 钻石排障 · 简体中文（2026-12-23 新增）
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="bigo-diamond-troubleshooting-zh.html" style="color: #0f172a; text-decoration: none;">
+        BIGO Live 钻石直充技术核对与 30 分钟未到账排查手册 &rarr;
+      </a>
+    </div>
+  </div>
+
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #1565c0; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
     <div style="font-size: 12px; color: #1565c0; font-weight: 600; margin-bottom: 4px;">
       价格参考 · 简体中文（2026-12-15 新增）
@@ -79,6 +90,17 @@
 
 <h3>英文内容导航</h3>
 <div style="display: grid; gap: 12px; margin-bottom: 24px;">
+
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #0f766e; font-weight: 600; margin-bottom: 4px;">
+      Kuaishou vs. Kwai · English Guide（New 2026-12-23）
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="kuaishou-vs-kwai-international-guide-en.html" style="color: #0f172a; text-decoration: none;">
+        Global Live-Streaming Top-Up Wiki: Kuaishou (CN) vs. Kwai &amp; International Payment Guide &rarr;
+      </a>
+    </div>
+  </div>
 
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #c1354b; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
     <div style="font-size: 12px; color: #c1354b; font-weight: 600; margin-bottom: 4px;">
