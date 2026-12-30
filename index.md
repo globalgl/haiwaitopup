@@ -30,6 +30,17 @@
 
 <h3>中文内容导航</h3>
 <div style="display: grid; gap: 12px; margin-bottom: 24px;">
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #b34a5b; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #b34a5b; font-weight: 600; margin-bottom: 4px;">
+      月糖充值 / 星币 · 简体中文（2026-12-30 新增）
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="yuetang-cardmvp-zh.html" style="color: #0f172a; text-decoration: none;">
+        月糖充值那两个必填框：账号填错比支付失败更常见 &rarr;
+      </a>
+    </div>
+  </div>
+
 
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
     <div style="font-size: 12px; color: #0f766e; font-weight: 600; margin-bottom: 4px;">
@@ -90,6 +101,17 @@
 
 <h3>英文内容导航</h3>
 <div style="display: grid; gap: 12px; margin-bottom: 24px;">
+  <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #b83b4f; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
+    <div style="font-size: 12px; color: #b83b4f; font-weight: 600; margin-bottom: 4px;">
+      Xiaohongshu / RED Coins · New English Guide（2026-12-30）
+    </div>
+    <div style="font-size: 16px; font-weight: 700;">
+      <a href="xiaohongshu-recharge-field-en.html" style="color: #0f172a; text-decoration: none;">
+        Xiaohongshu Recharge: The "Foreign Mobile Number" Box Is Not Your RED ID &rarr;
+      </a>
+    </div>
+  </div>
+
 
   <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);">
     <div style="font-size: 12px; color: #0f766e; font-weight: 600; margin-bottom: 4px;">
